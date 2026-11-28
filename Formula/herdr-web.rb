@@ -1,25 +1,25 @@
 class HerdrWeb < Formula
   desc "Browser client daemon for herdr-core"
   homepage "https://github.com/tsangpo/herdr-web"
-  version "0.2.25"
+  version "0.2.26"
   on_macos do
     on_arm do
-      url "https://github.com/tsangpo/homebrew-tap/releases/download/herdr-web-v0.2.25/herdr-web-aarch64-apple-darwin.tar.xz"
-      sha256 "d4dd85a6e37e1d98fd9f2148585ddad24d3290ec46c044d8b08b6a06b425b452"
+      url "https://github.com/tsangpo/homebrew-tap/releases/download/herdr-web-v0.2.26/herdr-web-aarch64-apple-darwin.tar.xz"
+      sha256 "facf474e7e92cce5dbe61a1c3c36509234a48d623ac64f5814816f4081efdadd"
     end
     on_intel do
-      url "https://github.com/tsangpo/homebrew-tap/releases/download/herdr-web-v0.2.25/herdr-web-x86_64-apple-darwin.tar.xz"
-      sha256 "7f8e1f8deea5d4d19c68d2369faa6929e290ad540464563d269ef472927bc0d7"
+      url "https://github.com/tsangpo/homebrew-tap/releases/download/herdr-web-v0.2.26/herdr-web-x86_64-apple-darwin.tar.xz"
+      sha256 "18659e23e2efa9f18c1bee4d25ccd227e2a032c4775d1089db035cc6591ed2de"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/tsangpo/homebrew-tap/releases/download/herdr-web-v0.2.25/herdr-web-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "37f82347be29cd7aa246944ce953c4b0c38ecbe82a8a618fe2502da3a6e38df0"
+      url "https://github.com/tsangpo/homebrew-tap/releases/download/herdr-web-v0.2.26/herdr-web-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "c5c6f65e39310d7c7f599c54b15ff1bb4be36c4fbdb54dec404fe1e176117390"
     end
     on_intel do
-      url "https://github.com/tsangpo/homebrew-tap/releases/download/herdr-web-v0.2.25/herdr-web-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "314b82e5670eb96f379e3bb8b3dc46ea525d7946413c01cd3c284d10867216d9"
+      url "https://github.com/tsangpo/homebrew-tap/releases/download/herdr-web-v0.2.26/herdr-web-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "2bdb7a8bb651fb1eb818cca6f6efafa040670b727ca75ca471a87ea79f775acf"
     end
   end
 
