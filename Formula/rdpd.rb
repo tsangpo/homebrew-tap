@@ -1,24 +1,24 @@
 class Rdpd < Formula
   desc "Remote desktop daemon serving a browser RDP client over WebSocket"
   homepage "https://github.com/tsangpo/rdpd"
-  version "0.1.0"
+  version "0.1.1"
 
   depends_on "freerdp"
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/tsangpo/homebrew-tap/releases/download/rdpd-v0.1.0/rdpd-aarch64-apple-darwin.tar.xz"
-    sha256 "3164abca576e18f62ea78e4e69e444ac6b5c9bd44de42cc73c547a8bc97fd006"
+    url "https://github.com/tsangpo/homebrew-tap/releases/download/rdpd-v0.1.1/rdpd-aarch64-apple-darwin.tar.xz"
+    sha256 "1b244dd69238659e288199dcd664f3c3ba273ed40eb011f2bdff4174e3118661"
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tsangpo/homebrew-tap/releases/download/rdpd-v0.1.0/rdpd-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "05f9c0455c5e2f504f2995747436aeac588516b376f8383949ce2e12ed7ab765"
+      url "https://github.com/tsangpo/homebrew-tap/releases/download/rdpd-v0.1.1/rdpd-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "d32c583e542e7851a22be23b475b284a1d6af4b92719480bf98b58390090cf11"
     end
     on_intel do
-      url "https://github.com/tsangpo/homebrew-tap/releases/download/rdpd-v0.1.0/rdpd-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "de6725dad236f0417274609d1c63b86216c6803de7c4e356915b54748e3b3471"
+      url "https://github.com/tsangpo/homebrew-tap/releases/download/rdpd-v0.1.1/rdpd-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "f38ad71331c4a84be4b92bcbbecbb85bb4e343fee8f568f42c9da69d09ae8e8a"
     end
   end
 
